@@ -1,6 +1,6 @@
 # Hi, I'm Sai Deepika 👋
 
-##🎓 Computer Science Student | Aspiring Software Developer | AI/ML Enthusiast
+🎓 Computer Science Student | Aspiring Software Developer | AI/ML Enthusiast
 
 I'm a Computer Science student passionate about building practical applications, solving real-world problems, and exploring emerging technologies.
 
